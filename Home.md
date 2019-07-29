@@ -1,1 +1,1 @@
-Welcome to the AWDFF wiki!
+[我该如何开始一场比赛](https://github.com/taropowder/AWDFF/wiki/%E6%88%91%E8%AF%A5%E5%A6%82%E4%BD%95%E5%BC%80%E5%A7%8B%E4%B8%80%E5%9C%BA%E6%AF%94%E8%B5%9B%3F)
