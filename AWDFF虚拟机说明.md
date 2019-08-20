@@ -40,3 +40,24 @@
 ![](http://img.taropowder.cn/1566272253.png?imageMogr2/thumbnail/!70p)
 排行榜也已经更新   
 ![](http://img.taropowder.cn/1566272270.png?imageMogr2/thumbnail/!70p)
+
+## 防御
+### ssh登录
+从这里可以看到ssh用户名密码
+![](http://img.taropowder.cn/1566272547.png?imageMogr2/thumbnail/!70p)  
+你可以利用`xshell`,`putty`等ssh客户端登录,为了方便我这里直接用命令行演示
+![](http://img.taropowder.cn/1566272697.png?imageMogr2/thumbnail/!70p)
+成功ssh进入服务,我们可以直接在容器内更改,也可以用sftp将网站拖下来审计修复后再传上去
+
+# 后台管理
+用管理员账户登录进入后台   
+url为你的ip后加上`admin`   
+用户名密码我们前文提到过   
+![](http://img.taropowder.cn/1566272917.png?imageMogr2/thumbnail/!70p)
+在后台我们可以管理一些比赛信息,这里我们主要介绍当选手无法恢复服务重置服务的步骤
+点击题目实例   
+![](http://img.taropowder.cn/1566273025.png?imageMogr2/thumbnail/!70p)
+选择要重启的题目,点击进入后点击右下角的黄色按钮    
+![](http://img.taropowder.cn/1566273080.png?imageMogr2/thumbnail/!70p)
+即可对此队伍的题目进行重启
+
